@@ -4,4 +4,4 @@ Project documentation for KU Polls web application project.
 * [[Requirements]]
 * [[Development Plan]]
 * [[Iteration 1 Plan]]
-* [[Project Board]]
+* [Project Board]()
