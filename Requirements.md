@@ -1,6 +1,7 @@
 ## Functional Requirement:
 
 1. Users should be able to create accounts and log in securely.
+2. Users can view poll results.
 
 ## Non-Functional Requirements:
 
