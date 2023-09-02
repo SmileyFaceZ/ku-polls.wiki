@@ -35,7 +35,7 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Add “How to Run” instructions that include using the virtual env.|
 |           | Review and cleanup all code.|
 
-### Milestones
+## Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
