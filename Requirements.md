@@ -7,5 +7,5 @@
 
 1. User passwords should be securely stored.
 2. Response times for loading polls and submitting votes should be fast.
-3. Ensure each answer option is distinct and doesn't overlap with others.
+3. Ensure each choice option is distinct and doesn't overlap with others.
 4. Use neutral language.
