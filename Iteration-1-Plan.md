@@ -20,6 +20,3 @@ A workable web app that displays poll questions and allows visitors to select a 
 ## Tasks
 
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/SmileyFaceZ/projects/1/views/2).
-
-## The End of Iteration 1
-
