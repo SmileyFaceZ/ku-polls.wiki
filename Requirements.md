@@ -9,3 +9,4 @@
 2. Response times for loading polls and submitting votes should be fast.
 3. Ensure each choice option is distinct and doesn't overlap with others.
 4. Use neutral language.
+5. Design and arrange the main page, question page, and vote results page to ensure an appealing and user-friendly presentation.
