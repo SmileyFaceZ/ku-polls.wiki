@@ -4,11 +4,13 @@ The objective of this iteration is to add an end date to polls, improve the navi
 
 ## Features
 
-1. Add an end_date attribute that is the ending date for voting.
-2. Add two methods `is_published` and `can_vote`, and modify your views code to use these two methods.
+1. A poll has an end date. No voting is allowed after the end date.
+2. The question has two methods `is_published` and `can_vote`, and modify your views code to use these two methods.
 3. Write unit tests for `is_published` and create a minimum of four unit tests for `can_vote`.
 4. When voting is not allowed, redirect them to the poll index and show an error message on the index page.
 5. Improve app navigation with base URL redirection and the appearance of the voting results page.
+6. Sensitive configuration data is separated from code.
+7. Automatic code coverage to measure how well unit tests cover the code.
 
 ## Milestone
 
