@@ -45,6 +45,13 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Error handling for voting restrictions. |
 |           | Improve app navigation and user experience. |
 |           | To externalize data for security and portability. |
+|     3     | Enable user login and authentication. |
+|           | Allow only one vote per authenticated user. |
+|           | Implement the ability for users to change their votes. |
+|           | Show users their previous choices on a poll. |
+|           | Display confirmation messages upon vote submission. |
+|           | Add login and logout functionality with consistent UI elements. |
+
 
 ## Technology and Tools
 
