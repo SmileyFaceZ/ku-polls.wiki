@@ -10,10 +10,16 @@ The objective of this iteration is to add an end date to polls, improve the navi
 4. A visitor can change his/her vote on a poll during the voting period, and his/her new vote replaces old vote.
 5. If a user selects a poll he already voted for, the list of choices shows which choice he/she previously selected.
 6. Add a link to “Login” or “Logout” to the polls index page.
+7. Add logging of important events, such as login, logout, failed login, and submitting a vote.
 
 ## Milestone
 
-1. 
+1. Enable user login and authentication.
+2. Allow only one vote per authenticated user.
+3. Implement the ability for users to change their votes.
+4. Show users their previous choices on a poll.
+5. Display confirmation messages upon vote submission.
+6. Add login and logout functionality with consistent UI elements.
 
 ## Tasks
 
