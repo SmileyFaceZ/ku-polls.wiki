@@ -23,4 +23,4 @@ The objective of this iteration is to add an end date to polls, improve the navi
 
 ## Tasks
 
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/SmileyFaceZ/projects/1/views/8).
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/SmileyFaceZ/projects/1/views/8).
