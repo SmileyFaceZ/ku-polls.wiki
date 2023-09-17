@@ -11,12 +11,16 @@
     - `email` (Optional)
     - `first_name` (Optional)
     - `last_name` (Optional)
+
 * Question: Represent a question text in polls.
     - `question_text` (Required)
+
 * Vote: Contain a user (from User class) and choice (from Choice class).
-    - `user`
+    - `user` (Foreign Key to django.contrib.auth)
     - `choice` (Foreign Key to Choice class)
+
 * Choice: Display a choice text of each question.
+    - `choice_text` (Required)
 
 ### Relations:
 * User - Vote : One-to-Many
