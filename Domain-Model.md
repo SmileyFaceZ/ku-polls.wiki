@@ -15,11 +15,11 @@
 * Question: Represent a question text in polls.
     - `question_text` (Required)
 
-* Vote: Contain a user (from User class) and choice (from Choice class).
+* Vote: Contain a user (from django.contrib.auth) and choice (from Choice class).
     - `user` (Foreign Key to django.contrib.auth)
     - `choice` (Foreign Key to Choice class)
 
-* Choice: Display a choice text of each question.
+* Choice: Represents a choice within a poll question..
     - `choice_text` (Required)
 
 ### Relations:
