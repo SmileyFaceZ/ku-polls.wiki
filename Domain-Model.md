@@ -2,12 +2,23 @@
 
 ***
 
-
-![Domain-model](https://cdn.discordapp.com/attachments/1015643820240675077/1152974756128239696/Domain-uml.jpg)
-
+![Domain-Model](https://cdn.discordapp.com/attachments/998122157844484116/1152977942041858159/IMG_0806.png)
 
 ### Description:
-* User: Can vote inly one time per question that contain a username and password. (email, first_name, last_name are Optional!)
-* Question: Display a question text.
-* Vote: Contain a user (from User class) 
-* Choice:
+* User: Represents a user who can vote one time of each question in polls.
+    - `username` (Required)
+    - `password` (Required)
+    - `email` (Optional)
+    - `first_name` (Optional)
+    - `last_name` (Optional)
+* Question: Represent a question text in polls.
+    - `question_text` (Required)
+* Vote: Contain a user (from User class) and choice (from Choice class).
+    - `user`
+    - `choice` (Foreign Key to Choice class)
+* Choice: Display a choice text of each question.
+
+### Relations:
+* User - Vote : One-to-Many
+* Vote - Choice : One-to-One
+* Choice - Question : Many-to-one
