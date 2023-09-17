@@ -25,4 +25,4 @@
 ### Relations:
 * User - Vote : One-to-Many
 * Vote - Choice : One-to-One
-* Choice - Question : Many-to-one
+* Choice - Question : Many-to-One
