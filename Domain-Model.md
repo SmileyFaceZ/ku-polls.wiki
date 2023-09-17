@@ -23,6 +23,6 @@
     - `choice_text` (Required)
 
 ### Relations:
-* User - Vote : One-to-Many
-* Vote - Choice : One-to-One
-* Choice - Question : Many-to-One
+* User - Vote : One-to-Many - Each user can have many votes, but each vote is associated with only one user.
+* Vote - Choice : One-to-One - Each vote corresponds to one Choice and each Choice can be voted for by only one user.
+* Choice - Question : Many-to-One - Each choice belongs to one question, and each question can have many choices.
