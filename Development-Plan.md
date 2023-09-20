@@ -51,6 +51,11 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Show users their previous choices on a poll. |
 |           | Display confirmation messages upon vote submission. |
 |           | Add login and logout functionality with consistent UI elements. |
+|     4     | A good quality app that others can install and run. |
+|           | Completion and release of the app's version 1.0.0. |
+|           | Provide detailed guidance for visitors on how to install your app directly from its GitHub repository. |
+|           | Cleanup all code. |
+|           | Useful functionality. |
 
 
 ## Technology and Tools
