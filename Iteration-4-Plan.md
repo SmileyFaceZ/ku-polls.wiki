@@ -1,26 +1,22 @@
 ## Goal
 
-The objective of this iteration is to add an end date to polls, improve the navigation and page layout, and add some useful methods so that views can query a poll using methods instead of testing attributes directly.
+The objective of this iteration is to produce a good quality app that others can install and run. After Iteration 3, KU Polls has useful functionality, even though not everything in the Vision Statement has been implemented.
 
 ## Features
 
-1. Add authentication in order to vote. A visitor must first authenticate (log in).
-2. Unauthenticated visitors cannot vote. In this case, a poll's detail page has a link to login.
-3. Each visitor is allowed only one vote per poll question.
-4. A visitor can change his/her vote on a poll during the voting period, and his/her new vote replaces old vote.
-5. If a user selects a poll he already voted for, the list of choices shows which choice he/she previously selected.
-6. Add a link to “Login” or “Logout” to the polls index page.
-7. Add logging of important events, such as login, logout, failed login, and submitting a vote.
+1. Create data fixtures for initial users and polls data.
+2. Write installation instructions for the application. 
+3. Add “How to Run” instructions that include using the virtual env.
+4. Review and cleanup all code.
 
 ## Milestone
 
-1. Enable user login and authentication.
-2. Allow only one vote per authenticated user.
-3. Implement the ability for users to change their votes.
-4. Show users their previous choices on a poll.
-5. Display confirmation messages upon vote submission.
-6. Add login and logout functionality with consistent UI elements.
+1. A good quality app that others can install and run.
+2. Completion and release of the app's version 1.0.0.
+3. Provide detailed guidance for visitors on how to install your app directly from its GitHub repository.
+4. Cleanup all code.
+5. Useful functionality.
 
 ## Tasks
 
-All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/SmileyFaceZ/projects/1/views/8).
+All tasks were recorded on the [Project Board for Iteration 4](https://github.com/users/SmileyFaceZ/projects/1/views/9).
